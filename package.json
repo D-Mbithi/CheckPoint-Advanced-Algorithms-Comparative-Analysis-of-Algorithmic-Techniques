@@ -1,0 +1,13 @@
+{
+  "name": "comparative-analysis-of-algorithmic-techniques",
+  "version": "1.0.0",
+  "description": "Comparative Analysis of Algorithmic Techniques",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js"
+  }
+}
